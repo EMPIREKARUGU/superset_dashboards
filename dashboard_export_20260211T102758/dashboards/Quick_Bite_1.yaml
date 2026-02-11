@@ -1,0 +1,204 @@
+dashboard_title: Quick_Bite
+description: null
+css: ''
+slug: null
+certified_by: ''
+certification_details: ''
+published: false
+uuid: bc1bd5bc-b9fd-4b9a-867a-ae084f3fca83
+position:
+  CHART-explore-1-1:
+    children: []
+    id: CHART-explore-1-1
+    meta:
+      chartId: 1
+      height: 50
+      sliceName: Total Customers
+      uuid: 88366c6b-967c-42e2-ba51-17ece180456e
+      width: 4
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - ROW-XPdgL4lXti3NLoSU6NwVO
+    type: CHART
+  CHART-explore-2-1:
+    children: []
+    id: CHART-explore-2-1
+    meta:
+      chartId: 2
+      height: 50
+      sliceName: Number of customers in each segment
+      uuid: 64d7e210-4ac2-4dd2-8a02-dda78aae7226
+      width: 4
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - ROW-XPdgL4lXti3NLoSU6NwVO
+    type: CHART
+  CHART-explore-3-1:
+    children: []
+    id: CHART-explore-3-1
+    meta:
+      chartId: 3
+      height: 50
+      sliceName: Revenue by Customer Segment
+      uuid: 8d374b8b-bf8c-47f1-8f0c-1b28fa1c370e
+      width: 4
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - ROW-XPdgL4lXti3NLoSU6NwVO
+    type: CHART
+  CHART-explore-4-1:
+    children: []
+    id: CHART-explore-4-1
+    meta:
+      chartId: 4
+      height: 50
+      sliceName: Win-Back Customers
+      uuid: 9eb30275-2d83-48fd-8bf8-93323f8e87a0
+      width: 4
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - ROW-UQbEVzojzJjzafhlGCMnV
+    type: CHART
+  CHART-explore-5-1:
+    children: []
+    id: CHART-explore-5-1
+    meta:
+      chartId: 5
+      height: 50
+      sliceName: Delivery Status vs Distance in Kilometres
+      uuid: ffd2140f-231a-4c9c-8a41-c2a9de108a0d
+      width: 4
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - ROW-UQbEVzojzJjzafhlGCMnV
+    type: CHART
+  CHART-explore-6-1:
+    children: []
+    id: CHART-explore-6-1
+    meta:
+      chartId: 6
+      height: 50
+      sliceName: Quality Trust View
+      uuid: 65fdb317-93d0-4d30-a11d-afdb87a2aee4
+      width: 4
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - ROW-UQbEVzojzJjzafhlGCMnV
+    type: CHART
+  DASHBOARD_VERSION_KEY: v2
+  GRID_ID:
+    children:
+    - ROW-XPdgL4lXti3NLoSU6NwVO
+    - ROW-UQbEVzojzJjzafhlGCMnV
+    id: GRID_ID
+    parents:
+    - ROOT_ID
+    type: GRID
+  HEADER_ID:
+    id: HEADER_ID
+    meta:
+      text: Quick_Bite
+    type: HEADER
+  ROOT_ID:
+    children:
+    - GRID_ID
+    id: ROOT_ID
+    type: ROOT
+  ROW-UQbEVzojzJjzafhlGCMnV:
+    children:
+    - CHART-explore-5-1
+    - CHART-explore-2-1
+    - CHART-explore-3-1
+    id: ROW-UQbEVzojzJjzafhlGCMnV
+    meta:
+      '0': ROOT_ID
+      background: BACKGROUND_TRANSPARENT
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    type: ROW
+  ROW-XPdgL4lXti3NLoSU6NwVO:
+    children:
+    - CHART-explore-1-1
+    - CHART-explore-4-1
+    - CHART-explore-6-1
+    id: ROW-XPdgL4lXti3NLoSU6NwVO
+    meta:
+      '0': ROOT_ID
+      background: BACKGROUND_TRANSPARENT
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    type: ROW
+metadata:
+  label_colors: {}
+  refresh_frequency: 0
+  timed_refresh_immune_slices: []
+  expanded_slices: {}
+  color_scheme: ''
+  cross_filters_enabled: true
+  show_chart_timestamps: false
+  shared_label_colors: []
+  map_label_colors:
+    Old Customer: '#1FA8C9'
+    New Customer: '#454E7C'
+    ? ''
+    : '#1FA8C9'
+    Late_delivery: '#1FA8C9'
+    Timely_delivery: '#454E7C'
+    Customers: '#1FA8C9'
+  color_scheme_domain: []
+  chart_configuration:
+    '2':
+      id: 2
+      crossFilters:
+        scope: global
+        chartsInScope:
+        - 1
+        - 3
+        - 4
+        - 5
+        - 6
+    '3':
+      id: 3
+      crossFilters:
+        scope: global
+        chartsInScope:
+        - 1
+        - 2
+        - 4
+        - 5
+        - 6
+    '4':
+      id: 4
+      crossFilters:
+        scope: global
+        chartsInScope:
+        - 1
+        - 2
+        - 3
+        - 5
+        - 6
+  global_chart_configuration:
+    scope:
+      rootPath:
+      - ROOT_ID
+      excluded: []
+    chartsInScope:
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+  native_filter_configuration: []
+  chart_customization_config: []
+  default_filters: '{}'
+theme_uuid: null
+version: 1.0.0

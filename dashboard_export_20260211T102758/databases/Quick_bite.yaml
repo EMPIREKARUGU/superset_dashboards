@@ -1,0 +1,15 @@
+database_name: Quick_bite
+sqlalchemy_uri: postgresql+psycopg2://postgres@host.docker.internal:5435/quick_bite
+cache_timeout: null
+expose_in_sqllab: true
+allow_run_async: false
+allow_ctas: false
+allow_cvas: false
+allow_dml: false
+allow_file_upload: false
+extra:
+  allows_virtual_table_explore: true
+impersonate_user: false
+configuration_method: dynamic_form
+uuid: 1197b863-ece8-4b0c-8d06-62323b96340d
+version: 1.0.0

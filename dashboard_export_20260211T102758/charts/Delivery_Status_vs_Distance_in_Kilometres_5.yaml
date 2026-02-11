@@ -1,0 +1,53 @@
+slice_name: Delivery Status vs Distance in Kilometres
+description: null
+certified_by: null
+certification_details: null
+viz_type: histogram_v2
+params:
+  datasource: 2__table
+  viz_type: histogram_v2
+  matrixify_enable_horizontal_layout: false
+  matrixify_show_column_headers: true
+  matrixify_mode_columns: metrics
+  matrixify_dimension_selection_mode_columns: members
+  matrixify_dimension_columns:
+    dimension: ''
+    values: []
+  matrixify_topn_value_columns: 10
+  matrixify_topn_order_columns: desc
+  matrixify_enable_vertical_layout: false
+  matrixify_show_row_labels: true
+  matrixify_mode_rows: metrics
+  matrixify_dimension_selection_mode_rows: members
+  matrixify_dimension_rows:
+    dimension: ''
+    values: []
+  matrixify_topn_value_rows: 10
+  matrixify_topn_order_rows: desc
+  matrixify_row_height: 300
+  matrixify_fit_columns_dynamically: true
+  matrixify_charts_per_row: 4
+  matrixify_cell_title_template: ''
+  column: distance_km
+  groupby:
+  - delivery_status
+  adhoc_filters: []
+  row_limit: 10000
+  bins: 5
+  normalize: false
+  cumulative: false
+  color_scheme: supersetColors
+  show_value: false
+  show_legend: true
+  x_axis_title: ''
+  x_axis_format: SMART_NUMBER
+  y_axis_title: ''
+  y_axis_format: SMART_NUMBER
+  extra_form_data: {}
+  dashboards:
+  - 1
+query_context: '{"datasource":{"id":2,"type":"table"},"force":false,"queries":[{"filters":[],"extras":{"having":"","where":""},"applied_time_extras":{},"columns":["delivery_status","distance_km"],"annotation_layers":[],"row_limit":10000,"series_limit":0,"group_others_when_limit_reached":false,"order_desc":true,"url_params":{},"custom_params":{},"custom_form_data":{},"post_processing":[{"operation":"histogram","options":{"column":"distance_km","groupby":["delivery_status"],"bins":5,"cumulative":false,"normalize":false}}]}],"form_data":{"datasource":"2__table","viz_type":"histogram_v2","matrixify_enable_horizontal_layout":false,"matrixify_show_column_headers":true,"matrixify_mode_columns":"metrics","matrixify_dimension_selection_mode_columns":"members","matrixify_dimension_columns":{"dimension":"","values":[]},"matrixify_topn_value_columns":10,"matrixify_topn_order_columns":"desc","matrixify_enable_vertical_layout":false,"matrixify_show_row_labels":true,"matrixify_mode_rows":"metrics","matrixify_dimension_selection_mode_rows":"members","matrixify_dimension_rows":{"dimension":"","values":[]},"matrixify_topn_value_rows":10,"matrixify_topn_order_rows":"desc","matrixify_row_height":300,"matrixify_fit_columns_dynamically":true,"matrixify_charts_per_row":4,"matrixify_cell_title_template":"","column":"distance_km","groupby":["delivery_status"],"adhoc_filters":[],"row_limit":10000,"bins":5,"normalize":false,"cumulative":false,"color_scheme":"supersetColors","show_value":false,"show_legend":true,"x_axis_title":"","x_axis_format":"SMART_NUMBER","y_axis_title":"","y_axis_format":"SMART_NUMBER","extra_form_data":{},"dashboards":[1],"force":false,"result_format":"json","result_type":"full"},"result_format":"json","result_type":"full"}'
+cache_timeout: null
+uuid: ffd2140f-231a-4c9c-8a41-c2a9de108a0d
+version: 1.0.0
+dataset_uuid: d60bfa9f-6620-46e5-8b9c-bdc0a8b4ba02
